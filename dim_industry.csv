@@ -1,0 +1,10 @@
+industry_key,industry_name,industry_sector,naics_code,industry_note
+1,Total Nonfarm,All Sectors,00,Aggregate of all nonfarm industries
+2,Information,Technology,51,"Software, internet, media, telecommunications"
+3,Professional & Business Services,Professional Services,54-56,"Consulting, legal, accounting, tech staffing"
+4,Education & Health Services,Social Services,61-62,"Universities, hospitals, clinics"
+5,Leisure & Hospitality,Consumer Services,71-72,"Restaurants, hotels, entertainment. COVID indicator."
+6,Financial Activities,Finance,52-53,"Banking, insurance, real estate, venture capital"
+7,Manufacturing,Production,31-33,"Semiconductors, electronics, hardware"
+8,"Trade, Transportation & Utilities",Trade & Logistics,42-49,"Wholesale, retail, trucking, ports"
+9,Government,Public Sector,90-92,"Federal, state, and local government employment"

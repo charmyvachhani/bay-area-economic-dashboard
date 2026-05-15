@@ -1,0 +1,109 @@
+series_key,series_id,series_name,source_name,full_source,granularity,geo_level,cbsa_code,msa_name,county_name,industry
+1,SMU06419400000000001,San Jose — Total Nonfarm,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Total Nonfarm
+2,SMU06419400500000001,San Jose — Information,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Information
+3,SMU06419400600000001,San Jose — Professional & Business Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Professional & Business Services
+4,SMU06419401000000001,San Jose — Education & Health Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Education & Health Services
+5,SMU06419401100000001,San Jose — Leisure & Hospitality,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Leisure & Hospitality
+6,SMU06419401500000001,San Jose — Government,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Government
+7,SMU06419404000000001,San Jose — Professional & Business Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Professional & Business Services
+8,SMU06419405000000001,San Jose — Leisure & Hospitality,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Leisure & Hospitality
+9,SMU06419409000000001,San Jose — Government,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Government
+10,SMU06418600000000001,San Francisco — Total Nonfarm,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Total Nonfarm
+11,SMU06418600500000001,San Francisco — Information,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Information
+12,SMU06418600600000001,San Francisco — Professional & Business Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Professional & Business Services
+13,SMU06418601000000001,San Francisco — Education & Health Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Education & Health Services
+14,SMU06418601100000001,San Francisco — Leisure & Hospitality,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Leisure & Hospitality
+15,SMU06418601500000001,San Francisco — Government,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Government
+16,SMU06418604000000001,San Francisco — Professional & Business Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Professional & Business Services
+17,SMU06418605000000001,San Francisco — Leisure & Hospitality,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Leisure & Hospitality
+18,SMU06418609000000001,San Francisco — Government,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Government
+19,SMU06418840000000001,Oakland — Total Nonfarm,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Total Nonfarm
+20,SMU06418840500000001,Oakland — Information,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Information
+21,SMU06418840600000001,Oakland — Professional & Business Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Professional & Business Services
+22,SMU06418841000000001,Oakland — Education & Health Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Education & Health Services
+23,SMU06418841100000001,Oakland — Leisure & Hospitality,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Leisure & Hospitality
+24,SMU06418841500000001,Oakland — Government,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Government
+25,SMU06418844000000001,Oakland — Professional & Business Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Professional & Business Services
+26,SMU06418845000000001,Oakland — Leisure & Hospitality,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Leisure & Hospitality
+27,SMU06418849000000001,Oakland — Government,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Government
+28,SMU06349000000000001,Napa MSA — Total Nonfarm,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Total Nonfarm
+29,SMU06349004000000001,Napa MSA — Professional & Business Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Professional & Business Services
+30,SMU06349005000000001,Napa MSA — Leisure & Hospitality,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Leisure & Hospitality
+31,SMU06349009000000001,Napa MSA — Government,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Government
+32,SMU06467000000000001,Vallejo MSA — Total Nonfarm,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Total Nonfarm
+33,SMU06467004000000001,Vallejo MSA — Professional & Business Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Professional & Business Services
+34,SMU06467005000000001,Vallejo MSA — Leisure & Hospitality,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Leisure & Hospitality
+35,SMU06467009000000001,Vallejo MSA — Government,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Government
+36,SMU06422200000000001,Santa Rosa MSA — Total Nonfarm,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Total Nonfarm
+37,SMU06422204000000001,Santa Rosa MSA — Professional & Business Services,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Professional & Business Services
+38,SMU06422205000000001,Santa Rosa MSA — Leisure & Hospitality,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Leisure & Hospitality
+39,SMU06422209000000001,Santa Rosa MSA — Government,BLS CES,Bureau of Labor Statistics — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Government
+40,SMU06419400000000001_EDD,San Jose — Total Nonfarm,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Total Nonfarm
+41,SMU06419400500000001_EDD,San Jose — Information,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Information
+42,SMU06419406000000001,San Jose — Professional & Business Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Professional & Business Services
+43,SMU06419407000000001,San Jose — Leisure & Hospitality,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Leisure & Hospitality
+44,SMU06419400800000001,San Jose — Financial Activities,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Financial Activities
+45,SMU06419400900000001,San Jose — Education & Health Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Education & Health Services
+46,SMU06419400600000001_EDD,San Jose — Manufacturing,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Manufacturing
+47,SMU06419400700000001,"San Jose — Trade, Transportation & Utilities",CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,"Trade, Transportation & Utilities"
+48,SMU06419401500000001_EDD,San Jose — Government,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,Government
+49,SMU06418600000000001_EDD,San Francisco — Total Nonfarm,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Total Nonfarm
+50,SMU06418600500000001_EDD,San Francisco — Information,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Information
+51,SMU06418606000000001,San Francisco — Professional & Business Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Professional & Business Services
+52,SMU06418607000000001,San Francisco — Leisure & Hospitality,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Leisure & Hospitality
+53,SMU06418600800000001,San Francisco — Financial Activities,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Financial Activities
+54,SMU06418600900000001,San Francisco — Education & Health Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Education & Health Services
+55,SMU06418600600000001_EDD,San Francisco — Manufacturing,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Manufacturing
+56,SMU06418600700000001,"San Francisco — Trade, Transportation & Utilities",CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,"Trade, Transportation & Utilities"
+57,SMU06418601500000001_EDD,San Francisco — Government,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41860,San Francisco-Oakland-Berkeley MSA,,Government
+58,SMU06418840000000001_EDD,Oakland — Total Nonfarm,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Total Nonfarm
+59,SMU06418840500000001_EDD,Oakland — Information,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Information
+60,SMU06418846000000001,Oakland — Professional & Business Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Professional & Business Services
+61,SMU06418847000000001,Oakland — Leisure & Hospitality,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Leisure & Hospitality
+62,SMU06418840800000001,Oakland — Financial Activities,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Financial Activities
+63,SMU06418840900000001,Oakland — Education & Health Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Education & Health Services
+64,SMU06418840600000001_EDD,Oakland — Manufacturing,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Manufacturing
+65,SMU06418840700000001,"Oakland — Trade, Transportation & Utilities",CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,"Trade, Transportation & Utilities"
+66,SMU06418841500000001_EDD,Oakland — Government,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,41884,Oakland-Berkeley-Livermore MSA,,Government
+67,SMU06349000000000001_EDD,Napa MSA — Total Nonfarm,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Total Nonfarm
+68,SMU06349000500000001,Napa MSA — Information,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Information
+69,SMU06349006000000001,Napa MSA — Professional & Business Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Professional & Business Services
+70,SMU06349007000000001,Napa MSA — Leisure & Hospitality,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Leisure & Hospitality
+71,SMU06349000800000001,Napa MSA — Financial Activities,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Financial Activities
+72,SMU06349001000000001,Napa MSA — Education & Health Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Education & Health Services
+73,SMU06349000600000001,Napa MSA — Manufacturing,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Manufacturing
+74,SMU06349000700000001,"Napa MSA — Trade, Transportation & Utilities",CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,"Trade, Transportation & Utilities"
+75,SMU06349001500000001,Napa MSA — Government,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,34900,Napa MSA,,Government
+76,SMU06467000000000001_EDD,Vallejo MSA — Total Nonfarm,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Total Nonfarm
+77,SMU06467000500000001,Vallejo MSA — Information,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Information
+78,SMU06467006000000001,Vallejo MSA — Professional & Business Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Professional & Business Services
+79,SMU06467007000000001,Vallejo MSA — Leisure & Hospitality,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Leisure & Hospitality
+80,SMU06467000800000001,Vallejo MSA — Financial Activities,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Financial Activities
+81,SMU06467001000000001,Vallejo MSA — Education & Health Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Education & Health Services
+82,SMU06467000600000001,Vallejo MSA — Manufacturing,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Manufacturing
+83,SMU06467000700000001,"Vallejo MSA — Trade, Transportation & Utilities",CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,"Trade, Transportation & Utilities"
+84,SMU06467001500000001,Vallejo MSA — Government,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,46700,Vallejo MSA,,Government
+85,SMU06422200000000001_EDD,Santa Rosa MSA — Total Nonfarm,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Total Nonfarm
+86,SMU06422200500000001,Santa Rosa MSA — Information,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Information
+87,SMU06422206000000001,Santa Rosa MSA — Professional & Business Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Professional & Business Services
+88,SMU06422207000000001,Santa Rosa MSA — Leisure & Hospitality,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Leisure & Hospitality
+89,SMU06422200800000001,Santa Rosa MSA — Financial Activities,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Financial Activities
+90,SMU06422201000000001,Santa Rosa MSA — Education & Health Services,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Education & Health Services
+91,SMU06422200600000001,Santa Rosa MSA — Manufacturing,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Manufacturing
+92,SMU06422200700000001,"Santa Rosa MSA — Trade, Transportation & Utilities",CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,"Trade, Transportation & Utilities"
+93,SMU06422201500000001,Santa Rosa MSA — Government,CA EDD CES,California EDD — Current Employment Statistics,Monthly,MSA,42220,Santa Rosa MSA,,Government
+94,ENU0608510010,Santa Clara County — Establishments,CA EDD QCEW,California EDD — Quarterly Census of Employment and Wages,Monthly,County,41940,,Santa Clara County,
+95,ENU0607510010,San Francisco County — Establishments,CA EDD QCEW,California EDD — Quarterly Census of Employment and Wages,Monthly,County,41860,,San Francisco County,
+96,ENU0608110010,San Mateo County — Establishments,CA EDD QCEW,California EDD — Quarterly Census of Employment and Wages,Monthly,County,41860,,San Mateo County,
+97,ENU0604110010,Marin County — Establishments,CA EDD QCEW,California EDD — Quarterly Census of Employment and Wages,Monthly,County,41860,,Marin County,
+98,ENU0600110010,Alameda County — Establishments,CA EDD QCEW,California EDD — Quarterly Census of Employment and Wages,Monthly,County,41884,,Alameda County,
+99,ENU0601310010,Contra Costa County — Establishments,CA EDD QCEW,California EDD — Quarterly Census of Employment and Wages,Monthly,County,41884,,Contra Costa County,
+100,ENU0605510010,Napa County — Establishments,CA EDD QCEW,California EDD — Quarterly Census of Employment and Wages,Monthly,County,34900,,Napa County,
+101,ENU0609510010,Solano County — Establishments,CA EDD QCEW,California EDD — Quarterly Census of Employment and Wages,Monthly,County,46700,,Solano County,
+102,ENU0609710010,Sonoma County — Establishments,CA EDD QCEW,California EDD — Quarterly Census of Employment and Wages,Monthly,County,42220,,Sonoma County,
+103,CENSUS_BDS_41940,San Jose-Sunnyvale-Santa Clara MSA — Firm Dynamics,Census BDS,Census Bureau — Business Dynamics Statistics,Annual,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,
+104,CENSUS_BDS_41860,San Francisco-Oakland-Berkeley MSA — Firm Dynamics,Census BDS,Census Bureau — Business Dynamics Statistics,Annual,MSA,41860,San Francisco-Oakland-Berkeley MSA,,
+105,CENSUS_BDS_41884_custom,Oakland-Berkeley-Livermore MSA — Firm Dynamics,Census BDS,Census Bureau — Business Dynamics Statistics,Annual,MSA,41884_custom,Oakland-Berkeley-Livermore MSA,,
+106,CENSUS_BDS_34900,Napa MSA — Firm Dynamics,Census BDS,Census Bureau — Business Dynamics Statistics,Annual,MSA,34900,Napa MSA,,
+107,CENSUS_BDS_46700,Vallejo MSA — Firm Dynamics,Census BDS,Census Bureau — Business Dynamics Statistics,Annual,MSA,46700,Vallejo MSA,,
+108,CENSUS_BDS_42220,Santa Rosa MSA — Firm Dynamics,Census BDS,Census Bureau — Business Dynamics Statistics,Annual,MSA,42220,Santa Rosa MSA,,

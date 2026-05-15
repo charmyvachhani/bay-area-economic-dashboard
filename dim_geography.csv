@@ -1,0 +1,16 @@
+geo_key,geo_type,cbsa_code,msa_name,county_name,county_fips,state,msa_note
+1,MSA,41940,San Jose-Sunnyvale-Santa Clara MSA,,,California,Santa Clara County only. Silicon Valley core.
+2,MSA,41860,San Francisco-Oakland-Berkeley MSA,,,California,"Post-2013 definition. SF, San Mateo, Marin, Alameda, Contra Costa."
+3,MSA,41884,Oakland-Berkeley-Livermore MSA,,,California,Alameda and Contra Costa counties. Custom aggregate.
+4,MSA,34900,Napa MSA,,,California,Napa County only. Wine country.
+5,MSA,46700,Vallejo MSA,,,California,Solano County only. Vallejo-Fairfield MSA.
+6,MSA,42220,Santa Rosa MSA,,,California,Sonoma County only. Santa Rosa-Petaluma MSA.
+7,County,41940,San Jose-Sunnyvale-Santa Clara MSA,Santa Clara County,6085,California,Only county in San Jose MSA.
+8,County,41860,San Francisco-Oakland-Berkeley MSA,San Francisco County,6075,California,SF MSA only.
+9,County,41860,San Francisco-Oakland-Berkeley MSA,San Mateo County,6081,California,SF MSA only.
+10,County,41860,San Francisco-Oakland-Berkeley MSA,Marin County,6041,California,SF MSA only.
+11,County,41884,Oakland-Berkeley-Livermore MSA,Alameda County,6001,California,Appears in both SF MSA and Oakland MSA.
+12,County,41884,Oakland-Berkeley-Livermore MSA,Contra Costa County,6013,California,Appears in both SF MSA and Oakland MSA.
+13,County,34900,Napa MSA,Napa County,6055,California,Only county in Napa MSA.
+14,County,46700,Vallejo MSA,Solano County,6095,California,Only county in Vallejo MSA.
+15,County,42220,Santa Rosa MSA,Sonoma County,6097,California,Only county in Santa Rosa MSA.

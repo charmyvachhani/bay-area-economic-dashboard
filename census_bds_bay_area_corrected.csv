@@ -1,0 +1,139 @@
+year,name,region_name,region_type,region_code,firms,estabs,emp,denom,estabs_entry,estabs_exit,job_creation,job_destruction,net_job_creation,firmdeath_firms,firmdeath_emp,estabs_net_growth,entry_rate,exit_rate
+2001,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,44950,52613,995352,980104,6058,5739,180634,149751,30883,3637,21962,319,11.51,10.91
+2002,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,44836,52831,953699,981296,6664,6629,173377,228395,-55018,3968,32931,35,12.61,12.55
+2003,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,44999,52876,936796,945172,6124,6055,149007,165473,-16466,3709,29780,69,11.58,11.45
+2004,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,45052,52902,934740,936020,6058,6053,148551,151719,-3168,3830,24494,5,11.45,11.44
+2005,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,45320,53427,936528,934192,6237,5719,135989,131293,4696,3759,21284,518,11.67,10.7
+2006,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,46321,54735,954467,946817,6956,5646,153188,138151,15037,3855,20799,1310,12.71,10.32
+2007,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,46615,55094,950143,952608,6756,6395,145788,150562,-4774,4006,25250,361,12.26,11.61
+2008,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,46145,54729,958260,954566,5932,6257,142274,135518,6756,4121,22881,-325,10.84,11.43
+2009,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,45017,53517,888962,928044,5113,6506,109879,187652,-77773,4156,25992,-1393,9.55,12.16
+2010,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,44360,52770,854838,871972,5099,5875,101437,135478,-34041,3639,18735,-776,9.66,11.13
+2011,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,44467,52949,857459,854158,5467,5293,119348,112722,6626,3357,17173,174,10.33,10.0
+2012,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,44885,53402,873155,865029,5566,5103,123760,108249,15511,3108,16658,463,10.42,9.56
+2013,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,45249,53848,901219,887089,5632,5157,130990,102848,28142,3157,17198,475,10.46,9.58
+2014,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,46020,54935,922219,911931,5941,4868,127443,107448,19995,3059,15364,1073,10.81,8.86
+2015,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,46774,55756,951819,937103,5867,5046,135142,105484,29658,3226,16970,821,10.52,9.05
+2016,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,47731,57045,982877,968125,6310,5028,139636,110587,29049,3418,18539,1282,11.06,8.81
+2017,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,48064,57498,1018941,1001003,5922,5474,152660,117591,35069,3592,20415,448,10.3,9.52
+2018,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,48476,57737,1028628,1023754,5739,5485,130218,120544,9674,3470,21656,254,9.94,9.5
+2019,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,49188,58532,1050755,1039912,6188,5388,139529,118356,21173,3659,19502,800,10.57,9.21
+2020,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,49893,59293,1049927,1050261,6486,5718,129408,129085,323,3804,22401,768,10.94,9.64
+2021,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,49322,58571,985976,1017812,6474,7191,123806,187463,-63657,4172,24300,-717,11.05,12.28
+2022,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,51093,60316,1063441,1024775,7644,5893,191132,113559,77573,3964,18399,1751,12.67,9.77
+2023,Oakland-Berkeley-Livermore (custom from Alameda + Contra Costa),Oakland-Berkeley-Livermore MSA (custom county aggregate),custom_county_aggregate,41884_custom,51684,61062,1084166,1073622,6652,5888,143047,122936,20111,4504,21848,764,10.89,9.64
+2001,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,88010,105818,1982848,1967567,12193,12147,363359,333882,29477,7797,54261,46,11.52,11.48
+2002,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,86696,105034,1859459,1937047,12662,13789,323559,479331,-155772,8480,73921,-1127,12.06,13.13
+2003,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,86502,104417,1838015,1848517,11639,12217,310666,331626,-20960,7540,52796,-578,11.15,11.7
+2004,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,86494,104358,1785504,1799545,11738,11835,267831,297472,-29641,7456,50595,-97,11.25,11.34
+2005,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,87074,105461,1786542,1784091,12312,11226,259971,255267,4704,7391,43082,1086,11.67,10.64
+2006,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,88753,107813,1837630,1815546,13379,11022,292551,248369,44182,7417,41420,2357,12.41,10.22
+2007,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,89653,108965,1855843,1846417,13135,11961,299637,282186,17451,7418,43228,1174,12.05,10.98
+2008,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,89208,108682,1882349,1869612,11717,11934,286680,261801,24879,7705,43718,-217,10.78,10.98
+2009,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,87554,106946,1774110,1847598,10312,12393,204064,349922,-145858,7860,53346,-2081,9.64,11.59
+2010,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,86463,105667,1727452,1751772,10419,11764,210607,258473,-47866,7262,37628,-1345,9.86,11.13
+2011,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,86900,106338,1723146,1723849,11378,10724,236218,236912,-694,6737,36197,654,10.7,10.08
+2012,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,88212,107671,1782659,1752132,11803,10446,270282,210359,59923,6385,35421,1357,10.96,9.7
+2013,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,89118,108807,1843689,1812919,11679,10485,268615,206915,61700,6468,36472,1194,10.73,9.64
+2014,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,90817,111124,1913670,1878894,12307,10012,277837,208521,69316,6419,33200,2295,11.08,9.01
+2015,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,92388,112954,1987100,1950757,12318,10493,294639,222257,72382,6770,37641,1825,10.91,9.29
+2016,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,93853,115109,2050527,2019506,12711,10561,295768,233196,62572,7150,43876,2150,11.04,9.17
+2017,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,94172,115880,2129660,2090555,12148,11382,329199,251796,77403,7494,48364,766,10.48,9.82
+2018,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,94666,115969,2175965,2152735,11377,11255,295239,248765,46474,7228,46559,122,9.81,9.71
+2019,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,95788,117307,2244819,2210532,12185,10819,318945,249951,68994,7450,43142,1366,10.39,9.22
+2020,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,96517,118243,2239718,2227687,12615,11675,298410,273135,25275,7825,50620,940,10.67,9.87
+2021,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,94284,115471,2088249,2165538,12427,15198,291541,444305,-152764,8649,57834,-2771,10.76,13.16
+2022,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,97611,118547,2302342,2195294,14945,11853,468196,255934,212262,7840,42650,3092,12.61,10.0
+2023,"San Francisco-Oakland-Fremont, CA Metro Area",San Francisco-Oakland-Berkeley MSA,metro,41860,98207,119362,2355563,2331301,12649,11807,332742,284567,48175,8923,49845,842,10.6,9.89
+2001,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,34419,40598,1000392,985938,5272,4988,205471,177653,27818,3259,37630,284,12.99,12.29
+2002,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,33567,39788,893156,951178,4927,5840,160809,277217,-116408,3676,42339,-913,12.38,14.68
+2003,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,33334,39353,848595,871188,4735,5156,137768,182815,-45047,3253,25482,-421,12.03,13.1
+2004,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,33407,39402,840251,845110,4821,4781,129072,139946,-10874,3040,23732,40,12.24,12.13
+2005,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,33743,39871,845109,841884,4999,4538,117863,110833,7030,3046,19386,461,12.54,11.38
+2006,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,34497,40903,885887,866913,5378,4355,147533,109896,37637,2994,16614,1023,13.15,10.65
+2007,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,34860,41483,917232,901517,5279,4687,145422,114198,31224,3040,16163,592,12.73,11.3
+2008,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,34628,41280,918384,916916,4552,4727,141582,137999,3583,3130,21225,-175,11.03,11.45
+2009,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,33755,40377,848890,885067,4078,5110,104247,176598,-72351,3237,20452,-1032,10.1,12.66
+2010,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,33280,39897,847226,848123,4114,4611,118567,120395,-1828,2935,17893,-497,10.31,11.56
+2011,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,33692,40404,868286,857907,4624,4126,125472,104382,21090,2641,14674,498,11.44,10.21
+2012,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,34524,41234,889737,879026,4881,4046,123804,101287,22517,2476,15710,835,11.84,9.81
+2013,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,34961,41769,919073,904382,4764,4219,152160,121652,30508,2673,15986,545,11.41,10.1
+2014,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,35479,42419,947986,935252,4681,4044,145459,119387,26072,2661,15943,637,11.04,9.53
+2015,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,35960,42976,993860,971581,4766,4206,148554,102395,46159,2790,16787,560,11.09,9.79
+2016,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,36444,43709,995050,983807,4979,4249,135087,112226,22861,2908,18692,730,11.39,9.72
+2017,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,36573,44019,1024791,1010424,4825,4511,138779,109436,29343,2992,21260,314,10.96,10.25
+2018,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,36620,44012,1047462,1036143,4493,4486,138012,115216,22796,2967,17833,7,10.21,10.19
+2019,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,36865,44327,1072274,1060324,4664,4350,137543,113885,23658,2999,18735,314,10.52,9.81
+2020,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,37120,44675,1057549,1050405,4924,4578,136552,121892,14660,3147,23327,346,11.02,10.25
+2021,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,36240,43669,989798,1023909,4677,5685,127646,196166,-68520,3330,23673,-1008,10.71,13.02
+2022,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,37325,44603,1071392,1030489,5378,4433,192218,109612,82606,3014,17884,945,12.06,9.94
+2023,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",San Jose-Sunnyvale-Santa Clara MSA,metro,41940,37519,44858,1112353,1091765,4669,4405,155276,114048,41228,3359,18841,264,10.41,9.82
+2001,"Napa, CA Metro Area",,metro,34900,3270,3478,53133,51973,371,299,8412,5999,2413,205,1307,72,10.67,8.6
+2001,"Vallejo, CA Metro Area",,metro,46700,5260,6017,102278,100194,690,605,17512,13330,4182,395,2395,85,11.47,10.05
+2001,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11072,12212,172256,168604,1357,1277,29508,22469,7039,843,4399,80,11.11,10.46
+2002,"Napa, CA Metro Area",,metro,34900,3316,3545,52725,53101,423,368,8034,8777,-743,233,1286,55,11.93,10.38
+2002,"Vallejo, CA Metro Area",,metro,46700,5329,6173,107294,105613,773,632,20966,17724,3242,404,2724,141,12.52,10.24
+2002,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11101,12299,162928,166873,1480,1418,27011,34873,-7862,891,5726,62,12.03,11.53
+2003,"Napa, CA Metro Area",,metro,34900,3371,3596,53388,53024,404,350,7904,7145,759,219,1091,54,11.23,9.73
+2003,"Vallejo, CA Metro Area",,metro,46700,5420,6311,106857,107114,782,641,19214,20004,-790,407,4216,141,12.39,10.16
+2003,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11115,12323,161358,162382,1372,1349,26281,28115,-1834,886,4136,23,11.13,10.95
+2004,"Napa, CA Metro Area",,metro,34900,3348,3582,54345,53993,368,387,6942,6347,595,261,1357,-19,10.27,10.8
+2004,"Vallejo, CA Metro Area",,metro,46700,5510,6413,107661,107259,767,668,16019,15343,676,445,2820,99,11.96,10.42
+2004,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11166,12397,163314,162406,1316,1243,24238,22280,1958,823,4070,73,10.62,10.03
+2005,"Napa, CA Metro Area",,metro,34900,3391,3640,54262,54323,395,340,6787,6882,-95,240,1297,55,10.85,9.34
+2005,"Vallejo, CA Metro Area",,metro,46700,5578,6505,108384,108017,771,680,15562,14696,866,454,2140,91,11.85,10.45
+2005,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11290,12578,161834,162631,1364,1193,23435,24959,-1524,805,3884,171,10.84,9.48
+2006,"Napa, CA Metro Area",,metro,34900,3443,3714,55182,54698,439,358,8216,7208,1008,267,1529,81,11.82,9.64
+2006,"Vallejo, CA Metro Area",,metro,46700,5633,6613,111003,109664,828,723,16646,14020,2626,504,2619,105,12.52,10.93
+2006,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11429,12773,166939,164848,1487,1288,25546,21276,4270,892,4154,199,11.64,10.08
+2007,"Napa, CA Metro Area",,metro,34900,3469,3758,58406,56792,413,366,9773,6602,3171,249,941,47,10.99,9.74
+2007,"Vallejo, CA Metro Area",,metro,46700,5638,6663,112297,111644,802,749,17184,15962,1222,492,2339,53,12.04,11.24
+2007,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11506,12877,165125,166031,1428,1321,23089,24899,-1810,889,4412,107,11.09,10.26
+2008,"Napa, CA Metro Area",,metro,34900,3485,3757,58874,58673,389,389,8211,7748,463,248,1747,0,10.35,10.35
+2008,"Vallejo, CA Metro Area",,metro,46700,5488,6488,109063,110720,676,850,15685,19021,-3336,554,2912,-174,10.42,13.1
+2008,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11357,12756,162723,163782,1247,1359,21504,23602,-2098,963,3877,-112,9.78,10.65
+2009,"Napa, CA Metro Area",,metro,34900,3411,3681,53765,56327,339,423,4996,10228,-5232,272,1977,-84,9.21,11.49
+2009,"Vallejo, CA Metro Area",,metro,46700,5327,6326,103494,107852,581,761,13434,21963,-8529,473,3639,-180,9.18,12.03
+2009,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,10914,12310,150655,156909,1069,1562,15807,28289,-12482,1039,4717,-493,8.68,12.69
+2010,"Napa, CA Metro Area",,metro,34900,3355,3639,53222,53394,334,376,5960,6287,-327,245,998,-42,9.18,10.33
+2010,"Vallejo, CA Metro Area",,metro,46700,5227,6215,100117,101746,546,664,11450,14661,-3211,397,2621,-118,8.79,10.68
+2010,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,10609,11977,142588,146576,1019,1358,16262,24330,-8068,812,3971,-339,8.51,11.34
+2011,"Napa, CA Metro Area",,metro,34900,3288,3565,54885,54063,296,368,6809,5228,1581,239,1417,-72,8.3,10.32
+2011,"Vallejo, CA Metro Area",,metro,46700,5212,6203,100081,100116,570,581,11986,12026,-40,344,1749,-11,9.19,9.37
+2011,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,10570,11956,144077,143352,1177,1196,20095,18627,1468,750,3480,-19,9.84,10.0
+2012,"Napa, CA Metro Area",,metro,34900,3344,3626,56728,55821,349,289,6985,5082,1903,187,755,60,9.62,7.97
+2012,"Vallejo, CA Metro Area",,metro,46700,5205,6204,101871,101145,589,590,14247,12791,1456,355,2037,-1,9.49,9.51
+2012,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,10697,12110,145553,144851,1200,1046,18751,17424,1327,666,3853,154,9.91,8.64
+2013,"Napa, CA Metro Area",,metro,34900,3408,3704,57321,56619,373,292,7526,6158,1368,176,957,81,10.07,7.88
+2013,"Vallejo, CA Metro Area",,metro,46700,5179,6158,105657,103787,532,577,15643,11863,3780,341,1437,-45,8.64,9.37
+2013,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,10682,12084,149773,147672,1128,1148,21003,16683,4320,741,3388,-20,9.33,9.5
+2014,"Napa, CA Metro Area",,metro,34900,3455,3762,59766,58557,367,310,7110,4661,2449,213,1201,57,9.76,8.24
+2014,"Vallejo, CA Metro Area",,metro,46700,5258,6295,107124,106394,653,517,12808,11386,1422,302,1462,136,10.37,8.21
+2014,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,10877,12346,157385,153639,1306,1041,23929,16431,7498,673,3103,265,10.58,8.43
+2015,"Napa, CA Metro Area",,metro,34900,3522,3832,61543,60676,360,298,8160,6483,1677,186,935,62,9.39,7.78
+2015,"Vallejo, CA Metro Area",,metro,46700,5345,6386,110159,108672,596,507,13575,10694,2881,309,1657,89,9.33,7.94
+2015,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11020,12516,163506,160461,1213,1047,23598,17687,5911,713,3387,166,9.69,8.37
+2016,"Napa, CA Metro Area",,metro,34900,3553,3872,61465,61457,356,317,6838,6774,64,214,1131,39,9.19,8.19
+2016,"Vallejo, CA Metro Area",,metro,46700,5424,6520,114402,112282,641,504,15147,10782,4365,339,1688,137,9.83,7.73
+2016,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11143,12688,165288,163954,1259,1082,22689,19787,2902,731,4020,177,9.92,8.53
+2017,"Napa, CA Metro Area",,metro,34900,3567,3905,62862,62119,360,327,8738,7214,1524,218,1873,33,9.22,8.37
+2017,"Vallejo, CA Metro Area",,metro,46700,5423,6527,115942,115025,610,602,15703,13763,1940,366,2651,8,9.35,9.22
+2017,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11278,12899,170550,167846,1246,1035,25708,20262,5446,655,3914,211,9.66,8.02
+2018,"Napa, CA Metro Area",,metro,34900,3613,3943,63233,63046,350,309,7325,6945,380,218,1854,41,8.88,7.84
+2018,"Vallejo, CA Metro Area",,metro,46700,5546,6627,117234,116621,612,515,16319,14995,1324,318,1831,97,9.23,7.77
+2018,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11308,12913,174198,172356,1181,1158,24314,20761,3553,760,3620,23,9.15,8.97
+2019,"Napa, CA Metro Area",,metro,34900,3625,3960,62901,63150,343,326,6433,7047,-614,227,1251,17,8.66,8.23
+2019,"Vallejo, CA Metro Area",,metro,46700,5617,6698,120389,118816,652,580,15661,12632,3029,384,2390,72,9.73,8.66
+2019,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11404,13009,177504,176040,1271,1174,24402,21267,3135,778,4091,97,9.77,9.02
+2020,"Napa, CA Metro Area",,metro,34900,3667,3995,63934,63432,345,309,7499,6569,930,211,964,36,8.64,7.73
+2020,"Vallejo, CA Metro Area",,metro,46700,5653,6738,120947,120678,691,652,15587,14956,631,443,2919,39,10.26,9.68
+2020,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11499,13092,176529,176985,1247,1164,20750,21679,-929,800,4071,83,9.52,8.89
+2021,"Napa, CA Metro Area",,metro,34900,3633,3964,57372,60636,377,407,6023,12573,-6550,245,1499,-30,9.51,10.27
+2021,"Vallejo, CA Metro Area",,metro,46700,5665,6740,116114,118452,746,744,13376,18207,-4831,424,1657,2,11.07,11.04
+2021,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11245,12917,164684,170478,1272,1445,20003,31650,-11647,907,4424,-173,9.85,11.19
+2022,"Napa, CA Metro Area",,metro,34900,3723,4046,64858,61137,421,339,13700,6121,7579,221,1222,82,10.41,8.38
+2022,"Vallejo, CA Metro Area",,metro,46700,5886,6923,119900,117964,813,629,17883,13828,4055,390,2169,184,11.74,9.09
+2022,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11584,13248,172621,167668,1543,1197,28931,18954,9977,819,4017,346,11.65,9.04
+2023,"Napa, CA Metro Area",,metro,34900,3761,4095,65497,64867,373,320,7865,6543,1322,259,1638,53,9.11,7.81
+2023,"Vallejo, CA Metro Area",,metro,46700,6011,7091,121773,120834,826,656,15395,13454,1941,503,2512,170,11.65,9.25
+2023,"Santa Rosa-Petaluma, CA Metro Area",,metro,42220,11530,13257,176617,175619,1278,1266,23508,21308,2200,978,5185,12,9.64,9.55
